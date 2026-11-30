@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security advisories
+    url: https://github.com/pythonms/hello-priv/security/advisories/new
+    about: Report vulnerabilities privately (do not open a public issue).
+  - name: Public mirror
+    url: https://github.com/pythonms/hello-pub
+    about: Public releases and tags (vX.Y.Z only).
