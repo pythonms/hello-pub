@@ -6,6 +6,19 @@
 
 
 
+
+## [0.2.0] - 2026-11-30
+
+### Changes
+- ## CHANGELOG bullets (from checked commits)
+
+### Features
+- changelog smoke test
+
+### Bug Fixes
+- changelog msg 2
+- changelog msg 1
+
 ## [0.1.3] - 2026-11-30
 
 ### Changes

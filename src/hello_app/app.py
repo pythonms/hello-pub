@@ -7,7 +7,7 @@ app = FastAPI(title="hello-app", version=__version__)
 
 @app.get("/")
 def root() -> dict[str, str]:
-    return {"message": "hello from hello-priv → hello-pub practice app, smoke test"}
+    return {"message": "hello from hello-priv → hello-pub practice app"}
 
 
 @app.get("/health")
