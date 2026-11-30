@@ -5,6 +5,15 @@
 
 
 
+
+## [0.1.3] - 2026-11-30
+
+### Changes
+- ## CHANGELOG bullets (from checked commits)
+
+### Bug Fixes
+- changelog msg
+
 ## [0.1.2] - 2026-11-30
 
 ### Bug Fixes
