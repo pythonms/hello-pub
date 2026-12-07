@@ -12,6 +12,7 @@ def root() -> dict[str, str]:
 
 @app.get("/health")
 def health() -> dict[str, str]:
+    """Return the health of the app."""
     return {"status": "ok"}
 
 
