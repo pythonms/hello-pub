@@ -28,6 +28,8 @@ Albo: `docker compose up --build`
 3. Promote PR `dev` → `main` → squash (tytuł = CHANGELOG).
 4. Main Release: czyste `vX.Y.Z` + sync do `hello-pub`.
 
+Na priv **default branch = `dev`** (pub zostaje na `main`) — [SETUP.md](SETUP.md) §4.
+
 Start ćwiczenia: **[PRACTICE.md](PRACTICE.md)** · szczegóły: [docs/workflows/](docs/workflows/).
 
 ## Remotes

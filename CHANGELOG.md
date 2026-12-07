@@ -9,6 +9,15 @@
 
 
 
+
+## [0.2.3] - 2026-12-07
+
+### Changes
+- ## CHANGELOG bullets (from checked commits)
+
+### Bug Fixes
+- add info
+
 ## [0.2.2] - 2026-12-07
 
 ### Changes
