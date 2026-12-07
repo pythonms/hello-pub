@@ -7,6 +7,15 @@
 
 
 
+
+## [0.2.1] - 2026-12-07
+
+### Changes
+- ## CHANGELOG bullets (from checked commits)
+
+### Bug Fixes
+- add doc string
+
 ## [0.2.0] - 2026-11-30
 
 ### Changes
